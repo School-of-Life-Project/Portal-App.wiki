@@ -13,6 +13,6 @@ Please file a issue immediately if you believe a featured website is propagating
 
 There are no major repositories of Portal content yet.
 
-A [demo course](https://github.com/transkatgirl/portal-test-course) has been created by the GitHub user transkatgirl to test the application.
+A [demo course](https://github.com/transkatgirl/portal-test-course) has been created by the GitHub user transkatgirl to help users test the application's functionality.
 
 ## Major Online Communities
